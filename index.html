@@ -1,41 +1,84 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+    <!-- Jeu de caractères utilisé pour l'encodage du fichier HTML -->
     <meta charset="UTF-8">
+    <!-- Viewport -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titre de la page -->
     <title>CV | Dexter Morgan</title>
-    <meta name="author" content="Thomas Tirole">
-    <meta name="description" content="CV du personnage Dexter Morgan">
+    <!-- Auteur -->
+    <meta name="author" content="Dexter Morgan">
+    <!-- Description de la page -->
+    <meta name="description" content="Le CV de Dexter Morgan, analyste de projections sanguines à Miami">
+    <!-- Reset CSS Normalize CSS -->
     <link rel="stylesheet" href="css/normalize.css">
+    <!-- CSS de base -->
     <link rel="stylesheet" href="css/main.css">
-    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
-    <link rel="manifest" href="./site.webmanifest">
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
 </head>
 <body>
 <header>
-    <a href="index.html">Logo du site</a>
+    <a href="img/dexter-morgan.jpg" target="_blank">
+        <img src="img/dexter-morgan.jpg" alt="Photo de Dexter Morgan, les mains jointes, sourire en coin">
+    </a>
+
     <nav>
         <ul>
-            <li><a href="#presentation">Présentation</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li>
+                <a href="#experience">Mon expérience</a>
+            </li>
+            <li>
+                <a href="#competences">Mes compétences</a>
+            </li>
+            <li>
+                <a href="#formation">Ma formation</a>
+            </li>
         </ul>
     </nav>
 </header>
 <main>
     <h1>Dexter Morgan</h1>
+    <p>Analyste de projections sanguines à la police de Miami. Méthodique, discret et <strong>très</strong> organisé.</p>
+
     <section>
-        <h2 id="presentation">Présentation</h2>
-        <p>Un paragraphe pas trop long à lire.</p>
+        <h2 id="experience">Mon expérience</h2>
+        <ul>
+            <li><strong>Depuis 2006</strong> Analyste de projections sanguines au Miami Metro Police Department : je reconstitue ce qui s'est passé à partir des traces de sang.</li>
+            <li><strong>Tous les lundis</strong> Livreur officiel de beignets pour toute la brigade. Très apprécié.</li>
+            <li><strong>Avant</strong> Stagiaire au laboratoire médico-légal du comté de Miami-Dade.</li>
+        </ul>
     </section>
+
     <section>
-        <h2 id="contact">Contact</h2>
-        <p>Un autre paragraphe.</p>
+        <h2 id="competences">Mes compétences</h2>
+        <ul>
+            <li>Analyse de projections sanguines</li>
+            <li>Rangement extrême : chaque chose à sa place, chaque lame étiquetée</li>
+            <li>Discrétion absolue</li>
+            <li>HTML et CSS <em>(en cours d'apprentissage)</em></li>
+            <li>Pêche en haute mer, à bord de mon bateau</li>
+        </ul>
     </section>
+
+    <section>
+        <h2 id="formation">Ma formation</h2>
+        <ul>
+            <li>Scolarité obligatoire à Miami</li>
+            <li>Études en médecine légale, Université de Miami</li>
+            <li>Leçons de vie de mon père adoptif, Harry Morgan, policier : toujours suivre les règles</li>
+        </ul>
+    </section>
+
+    <img src="img/je-peux-pas-le-prouver.jpg" alt="Un homme au volant lance un regard soupçonneux">
+    <p><em>Vous utilisez l'IA, mais je peux pas le prouver.</em></p>
 </main>
 <footer>
-    <p>&copy; 2026 Laure Dinateur</p>
+    <p>&copy; 2026 Thomas Tirole | <a href="mailto:thomas.tirole@divtec.ch">thomas.tirole@divtec.ch</a></p>
 </footer>
 </body>
 </html>
