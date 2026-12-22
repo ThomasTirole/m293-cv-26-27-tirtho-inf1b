@@ -1,3 +1,17 @@
+/* fjalla-one-regular - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Fjalla One';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/fjalla-one-v16-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+:root {
+    --couleur-principale: #1d4e89;
+    --couleur-fond: rgba(29, 78, 137, 0.1);
+}
+
 *,
 *::before,
 *::after {
@@ -19,9 +33,41 @@ img {
 }
 
 a {
-    color: steelblue;
+    color: darkblue;
 }
 
 a:hover {
     color: midnightblue;
+}
+
+h1, h2 {
+    color: var(--couleur-principale);
+    font-family: "Fjalla One", Helvetica, sans-serif
+}
+
+header, footer {
+    background-color: bisque;
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+nav a {
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-style: italic;
+}
+
+nav a:hover {
+    color: var(--couleur-principale);
+}
+
+.intro {
+    text-align:center;
+}
+
+.photo {
+    max-width: 200px;
 }
